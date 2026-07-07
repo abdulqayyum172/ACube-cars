@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A CUBE CARS</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        /* --- Animation Styles --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.9s cubic-bezier(0.17, 0.55, 0.55, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hover effect for car/value cards */
+        .value-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        nav a:hover {
+            color: #ffb400 !important;
+            transition: 0.3s;
+        }
+
+        /* Mobile Responsive adjustments */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; padding: 10px 5% !important; }
+            nav ul { margin-top: 15px; gap: 10px; }
+            nav ul li { margin-left: 10px !important; }
+            header { padding: 140px 5% 60px !important; }
+            header h1 { font-size: 2.2rem !important; }
+            section { padding: 60px 5% !important; }
+            .about-container { flex-direction: column !important; gap: 30px !important; text-align: center; }
+            .about-container div { min-width: 100% !important; }
+            footer div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; text-align: center !important; }
+            footer span[style*="float: right"] { float: none !important; display: block; margin-top: 5px; }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; padding: 0; font-family: 'Arial', sans-serif; background-color: #ffffff; color: #1a1a1a; line-height: 1.6; overflow-x: hidden;">
+
+    <nav style="display: flex; justify-content: space-between; align-items: center; background-color: #111; padding: 15px 5%; position: fixed; width: 100%; top: 0; z-index: 1000; box-sizing: border-box; border-bottom: 2px solid #ffb400;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="logo.png" alt="A Cube Cars Logo" style="height: 40px;">
+            <span style="color: #ffb400; font-size: 22px; font-weight: bold; letter-spacing: 1px;">A CUBE CARS</span>
+        </div>
+        <ul style="list-style: none; display: flex; margin: 0; padding: 0;">
+            <li style="margin-left: 20px;"><a href="index.html" style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">HOME</a></li>
+            <li style="margin-left: 20px;"><a href="about.html" style="color: #ffb400; text-decoration: none; font-size: 14px; font-weight: bold;">ABOUT</a></li>
+            <li style="margin-left: 20px;"><a href="cars.html" style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">CARS</a></li>
+            <li style="margin-left: 20px;"><a href="services.html" style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">SERVICES</a></li>
+            <li style="margin-left: 20px;"><a href="contact.html" style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <header style="padding: 180px 5% 100px; background: #222; text-align: center;">
+        <h1 id="hero-title" style="font-size: 3.5rem; margin: 0; color: #fff; letter-spacing: 2px; opacity: 0; transform: scale(0.9); transition: 1.2s all;">DRIVEN BY EXCELLENCE</h1>
+        <p style="color: #ffb400; font-size: 1.2rem; margin-top: 10px; text-transform: uppercase; letter-spacing: 1px;">The Story of A CUBE CARS</p>
+    </header>
+
+    <section style="padding: 100px 10%;">
+        <div class="about-container reveal" style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center; margin-bottom: 80px;">
+            <div style="flex: 1; min-width: 320px;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 25px; color: #111;">Your Premier Automotive Partner</h2>
+                <p style="font-size: 1.1rem; color: #444; margin-bottom: 20px;">
+                    At <strong>A CUBE CARS</strong>, we don't just sell vehicles; we provide a gateway to a superior driving experience.
+                </p>
+            </div>
+            <div style="flex: 1; min-width: 320px; text-align: center;">
+                <img src="logo.png" alt="A Cube Cars Logo" style="width: 100%; max-width: 350px;">
+            </div>
+        </div>
+
+        <div class="reveal" style="background-color: #f9f9f9; padding: 60px 5%; border-radius: 10px; margin-bottom: 80px;">
+            <h2 style="text-align: center; margin-bottom: 50px;">OUR CORE VALUES</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <div class="value-card" style="text-align: center; padding: 30px; background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <h3 style="color: #ffb400; margin-bottom: 15px;">Quality Assurance</h3>
+                    <p style="color: #666;">Every car undergoes a rigorous 150-point inspection.</p>
+                </div>
+                <div class="value-card" style="text-align: center; padding: 30px; background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <h3 style="color: #ffb400; margin-bottom: 15px;">Customer First</h3>
+                    <p style="color: #666;">Building long-term relationships through honesty.</p>
+                </div>
+                <div class="value-card" style="text-align: center; padding: 30px; background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <h3 style="color: #ffb400; margin-bottom: 15px;">Expert Sourcing</h3>
+                    <p style="color: #666;">Finding rare trims other dealerships cannot access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reveal" style="background-color: #111; color: white; padding: 100px 5%; text-align: center;">
+        <h2 style="font-size: 2.5rem; margin-bottom: 20px; color: #ffb400;">READY TO START YOUR JOURNEY?</h2>
+        <a href="./view all cars.html" style="display: inline-block; padding: 15px 40px; background-color: #ffb400; color: #111; text-decoration: none; font-weight: bold; font-size: 1rem; border-radius: 5px; transition: 0.3s;">VIEW ALL CARS</a>
+    </section>
+
+    <footer style="padding: 80px 5% 40px; background: #111; color: #bbb; font-family: 'Segoe UI', Arial, sans-serif; border-top: 3px solid #ffb400;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-bottom: 50px;">
+            <div>
+                <h3 style="color: #fff; margin-bottom: 20px; letter-spacing: 1px;">A CUBE CARS</h3>
+                <p style="font-size: 0.85rem; line-height: 1.8; color: #999;">
+                    Premium automotive dealership specializing in Toyota, Nissan, and Ford. We provide high-quality vehicles with a commitment to transparency.
+                </p>
+            </div>
+
+            <div>
+                <h4 style="color: #fff; margin-bottom: 25px; font-size: 1rem; border-bottom: 2px solid #ffb400; display: inline-block; padding-bottom: 5px;">EXPLORE</h4>
+                <ul style="list-style: none; padding: 0; font-size: 0.9rem; line-height: 2.2;">
+                    <li><a href="index.html" style="color: #bbb; text-decoration: none;">Home</a></li>
+                    <li><a href="cars.html" style="color: #bbb; text-decoration: none;">View Inventory</a></li>
+                    <li><a href="services.html" style="color: #bbb; text-decoration: none;">Our Services</a></li>
+                    <li><a href="about.html" style="color: #bbb; text-decoration: none;">About Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 style="color: #fff; margin-bottom: 25px; font-size: 1rem; border-bottom: 2px solid #ffb400; display: inline-block; padding-bottom: 5px;">BUSINESS HOURS</h4>
+                <p style="font-size: 0.85rem; margin-bottom: 10px;">Mon - Fri: <span style="color: #fff; float: right;">9:00 AM - 6:00 PM</span></p>
+                <p style="font-size: 0.85rem; margin-bottom: 10px;">Saturday: <span style="color: #fff; float: right;">10:00 AM - 4:00 PM</span></p>
+                <p style="font-size: 0.85rem; margin-bottom: 10px;">Sunday: <span style="color: #ffb400; float: right;">Closed</span></p>
+            </div>
+
+            <div>
+                <h4 style="color: #fff; margin-bottom: 25px; font-size: 1rem; border-bottom: 2px solid #ffb400; display: inline-block; padding-bottom: 5px;">NEWSLETTER</h4>
+                <form style="display: flex; gap: 5px; margin-top: 10px;">
+                    <input type="email" placeholder="Your Email" style="padding: 10px; border: none; border-radius: 4px; background: #222; color: white; width: 100%;">
+                    <button type="submit" style="background: #ffb400; color: #111; border: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; cursor: pointer;">GO</button>
+                </form>
+            </div>
+        </div>
+
+        <div style="border-top: 1px solid #222; padding-top: 30px; text-align: center;">
+            <div style="margin-bottom: 15px;">
+                <span style="margin: 0 15px; font-size: 0.85rem;">📍 123 Car Street, Automall City</span>
+                <span style="margin: 0 15px; font-size: 0.85rem;">📞 +1 234 567 890</span>
+                <span style="margin: 0 15px; font-size: 0.85rem;">📧 info@acubecars.com</span>
+            </div>
+            <p style="font-size: 0.75rem; color: #555;">&copy; 2026 A CUBE CARS. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Initial Hero Fade-in
+            const heroTitle = document.getElementById('hero-title');
+            setTimeout(() => {
+                heroTitle.style.opacity = "1";
+                heroTitle.style.transform = "scale(1)";
+            }, 300);
+
+            // 2. Scroll Reveal Observer
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        
+                        // Stagger children if it's the core values section
+                        const cards = entry.target.querySelectorAll('.value-card');
+                        cards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.style.opacity = "1";
+                                card.style.transform = "translateY(0)";
+                            }, index * 200);
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

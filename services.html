@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A CUBE CARS</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                padding: 10px 5% !important;
+            }
+
+            nav ul {
+                margin-top: 15px;
+                justify-content: center;
+                width: 100%;
+            }
+
+            nav ul li {
+                margin: 0 10px !important;
+            }
+
+            header {
+                padding: 120px 5% 40px !important;
+            }
+
+            header h1 {
+                font-size: 2.2rem !important;
+            }
+
+
+            .services-grid {
+                grid-template-columns: 1fr !important;
+                padding: 40px 5% !important;
+            }
+
+            .cta-section {
+                padding: 40px 5% !important;
+            }
+
+            .cta-section h2 {
+                font-size: 1.5rem !important;
+            }
+
+
+            footer div[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+                text-align: center !important;
+            }
+
+            footer div[style*="text-align: left"] {
+                text-align: center !important;
+            }
+
+            footer span[style*="float: right"] {
+                float: none !important;
+                display: block;
+                margin-top: 5px;
+            }
+
+            footer form {
+                justify-content: center;
+            }
+
+            .contact-info span {
+                display: block !important;
+                margin: 10px 0 !important;
+            }
+        }
+    </style>
+</head>
+
+<body
+    style="margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; background-color: #f9f9f9; color: #111;">
+
+    <nav
+        style="display: flex; justify-content: space-between; align-items: center; background-color: #111; padding: 15px 5%; position: fixed; width: 100%; top: 0; z-index: 1000; box-sizing: border-box; border-bottom: 2px solid #ffb400;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="logo.png" alt="A Cube Cars Logo" style="height: 40px;">
+            <span style="color: #ffb400; font-size: 22px; font-weight: bold; letter-spacing: 1px;">A CUBE CARS</span>
+        </div>
+        <ul style="list-style: none; display: flex; margin: 0; padding: 0;">
+            <li style="margin-left: 20px;"><a href="index.html"
+                    style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">HOME</a></li>
+            <li style="margin-left: 20px;"><a href="about.html"
+                    style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">ABOUT</a></li>
+            <li style="margin-left: 20px;"><a href="cars.html"
+                    style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">CARS</a></li>
+            <li style="margin-left: 20px;"><a href="services.html"
+                    style="color: #ffb400; text-decoration: none; font-size: 14px; font-weight: bold;">SERVICES</a></li>
+            <li style="margin-left: 20px;"><a href="contact.html"
+                    style="color: white; text-decoration: none; font-size: 14px; font-weight: bold;">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <header style="padding: 160px 5% 60px; background: #222; text-align: center; color: white;">
+        <h1 style="font-size: 3rem; margin: 0;">OUR SERVICES</h1>
+        <p style="color: #ffb400; margin-top: 10px; font-size: 1.1rem; letter-spacing: 2px;">BEYOND THE SALE</p>
+    </header>
+
+    <section class="services-grid"
+        style="padding: 80px 10%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;">
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">🚗</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Premium Sales</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">A curated selection of Nissan and Toyota
+                vehicles verified through 150-point inspections.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">🛡️</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Extended Warranty</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Tiered warranty packages covering mechanical
+                and electrical components for up to 3 years.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">🔍</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Bespoke Sourcing</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Track down the exact vehicle you desire
+                through our exclusive global dealership network.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">💳</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Smart Financing</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Competitive rates and flexible payment plans
+                tailored to your personal or business budget.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">✨</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Pro Detailing</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Professional ceramic coating, paint
+                correction, and interior deep-cleaning services.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">🔄</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Trade-In Program</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Professional valuations to get the best market
+                price toward your purchase.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">🛠️</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Maintenance</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Expert scheduled servicing with genuine parts
+                to keep your car in peak performance.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">📋</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Insurance Help</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">We assist in finding the best comprehensive
+                insurance coverage for your investment.</p>
+        </div>
+
+        <div
+            style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid #ffb400;">
+            <div style="font-size: 40px; margin-bottom: 20px;">🏢</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 15px;">Fleet Solutions</h3>
+            <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Customized automotive solutions for businesses
+                requiring reliable corporate fleets.</p>
+        </div>
+    </section>
+
+    <section class="cta-section" style="background-color: #ffb400; padding: 60px 10%; text-align: center;">
+        <h2 style="margin: 0; font-size: 2rem;">READY TO GET STARTED?</h2>
+        <p style="margin: 15px 0 30px; font-weight: bold;">Contact our team today for a custom service quote or vehicle
+            inquiry.</p>
+        <a href="contact.html"
+            style="display: inline-block; padding: 15px 40px; background: #111; color: white; text-decoration: none; font-weight: bold; border-radius: 5px;">GET
+            A QUOTE</a>
+    </section>
+
+    <footer
+        style="padding: 80px 5% 40px; background: #111; color: #bbb; text-align: center; font-family: 'Segoe UI', Arial, sans-serif; border-top: 3px solid #ffb400;">
+        <div
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; text-align: left; margin-bottom: 50px;">
+            <div>
+                <h3 style="color: #fff; margin-bottom: 20px; letter-spacing: 1px;">A CUBE CARS</h3>
+                <p style="font-size: 0.85rem; line-height: 1.8; color: #999;">Premium automotive dealership specializing
+                    in Toyota, Nissan, and Ford.</p>
+                <div style="margin-top: 20px;">
+                    <a href="#"
+                        style="color: #ffb400; text-decoration: none; margin-right: 15px; font-weight: bold;">FACEBOOK</a>
+                    <a href="#"
+                        style="color: #ffb400; text-decoration: none; margin-right: 15px; font-weight: bold;">INSTAGRAM</a>
+                </div>
+            </div>
+
+            <div>
+                <h4
+                    style="color: #fff; margin-bottom: 25px; font-size: 1rem; border-bottom: 2px solid #ffb400; display: inline-block; padding-bottom: 5px;">
+                    EXPLORE</h4>
+                <ul style="list-style: none; padding: 0; font-size: 0.9rem; line-height: 2.2;">
+                    <li><a href="index.html" style="color: #bbb; text-decoration: none;">Home</a></li>
+                    <li><a href="cars.html" style="color: #bbb; text-decoration: none;">View Inventory</a></li>
+                    <li><a href="services.html" style="color: #bbb; text-decoration: none;">Our Services</a></li>
+                    <li><a href="about.html" style="color: #bbb; text-decoration: none;">About Us</a></li>
+                    <li><a href="contact.html" style="color: #bbb; text-decoration: none;">Book a Test Drive</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4
+                    style="color: #fff; margin-bottom: 25px; font-size: 1rem; border-bottom: 2px solid #ffb400; display: inline-block; padding-bottom: 5px;">
+                    BUSINESS HOURS</h4>
+                <p style="font-size: 0.85rem; margin-bottom: 10px;">Mon - Fri: <span
+                        style="color: #fff; float: right;">9:00 AM - 6:00 PM</span></p>
+                <p style="font-size: 0.85rem; margin-bottom: 10px;">Saturday: <span
+                        style="color: #fff; float: right;">10:00 AM - 4:00 PM</span></p>
+                <p style="font-size: 0.85rem; margin-bottom: 10px;">Sunday: <span
+                        style="color: #ffb400; float: right;">Closed</span></p>
+            </div>
+
+            <div>
+                <h4
+                    style="color: #fff; margin-bottom: 25px; font-size: 1rem; border-bottom: 2px solid #ffb400; display: inline-block; padding-bottom: 5px;">
+                    NEWSLETTER</h4>
+                <form style="display: flex; gap: 5px;">
+                    <input type="email" placeholder="Your Email"
+                        style="padding: 10px; border: none; border-radius: 4px; background: #222; color: white; width: 100%; outline: none;">
+                    <button type="submit"
+                        style="background: #ffb400; color: #111; border: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; cursor: pointer;">GO</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="contact-info" style="border-top: 1px solid #222; padding-top: 30px; text-align: center;">
+            <div style="margin-bottom: 15px;">
+                <span style="margin: 0 15px; font-size: 0.85rem;">📍 123 Car Street, Automall City</span>
+                <span style="margin: 0 15px; font-size: 0.85rem;">📞 +1 234 567 890</span>
+                <span style="margin: 0 15px; font-size: 0.85rem;">📧 info@acubecars.com</span>
+            </div>
+            <p style="font-size: 0.75rem; color: #555;">&copy; 2025 A CUBE CARS. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
